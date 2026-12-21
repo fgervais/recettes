@@ -8,6 +8,7 @@ adaptées pour être un peu moins sucrées que la moyenne.
 - [Brioches à la cannelle](brioches-a-la-cannelle.md)
 - [Muffins anglais](muffins-anglais.md)
 - [Muffins au chocolat](muffins-au-chocolat.md)
+- [Muffins aux bananes](muffins-aux-bananes.md)
 - [Muffins aux canneberges](muffins-aux-canneberges.md)
 - [Pain en cocotte](pain-en-cocotte.md)
 - [Pain tranché](pain-tranche.md)
