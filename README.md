@@ -13,3 +13,4 @@ adaptées pour être un peu moins sucrées que la moyenne.
 - [Muffins aux canneberges](muffins-aux-canneberges.md)
 - [Pain en cocotte](pain-en-cocotte.md)
 - [Pain tranché](pain-tranche.md)
+- [Tourtière du Saguenay](tourtiere-du-saguenay.md)
