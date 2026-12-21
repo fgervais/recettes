@@ -5,6 +5,7 @@ adaptées pour être un peu moins sucrées que la moyenne.
 
 ## Table des matières
 
+- [Boulettes pour hamburger](boulettes-pour-hamburger.md)
 - [Brioches à la cannelle](brioches-a-la-cannelle.md)
 - [Crêpes](crepes.md)
 - [Muffins anglais](muffins-anglais.md)
