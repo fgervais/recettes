@@ -6,6 +6,7 @@ adaptées pour être un peu moins sucrées que la moyenne.
 ## Table des matières
 
 - [Brioches à la cannelle](brioches-a-la-cannelle.md)
+- [Crêpes](crepes.md)
 - [Muffins anglais](muffins-anglais.md)
 - [Muffins au chocolat](muffins-au-chocolat.md)
 - [Muffins aux bananes](muffins-aux-bananes.md)
