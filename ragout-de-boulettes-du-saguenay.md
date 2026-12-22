@@ -25,7 +25,7 @@ une purée de pommes de terre.
   2 carottes moyennes)
 - 2000 g (2 L) d'eau froide (plus de l'eau chaude pour compléter à
   2500 g après filtrage)
-- 18 g (3 c. à thé) de sel fin
+- 9 g (1 ½ c. à thé) de sel fin
 - 2 g (1 c. à thé) de poivre noir moulu
 - 2 feuilles de laurier séchées
 
@@ -61,7 +61,7 @@ une purée de pommes de terre.
    de carottes dans la cocotte et faire dorer pendant 3 minutes.
 4. Remettre le rôti et ses jus dans la cocotte. Verser les 2000 g
    (2 L) d'eau froide en grattant le fond avec une cuillère en bois
-   pour décoller les sucs, puis ajouter les 18 g de sel fin, les 2 g
+   pour décoller les sucs, puis ajouter les 9 g de sel fin, les 2 g
    de poivre noir moulu et les 2 feuilles de laurier.
 5. Couvrir et cuire au four à **180 °C (350 °F)** pendant **3 heures**,
    jusqu'à ce que la viande se détache facilement à la fourchette.
