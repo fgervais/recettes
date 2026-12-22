@@ -22,7 +22,8 @@ sucrés et préparés au yogourt nature.
 ### Ingrédients liquides
 
 - 330 g de chair de bananes mûres (environ 3 bananes moyennes)
-- 120 g de yogourt nature 2 %
+- 120 g de yogourt nature 2 % *(ou 90 g de yogourt grec nature 2 % et
+  30 g d'eau)*
 - 70 g d'huile végétale neutre (canola)
 - 2 œufs
 
@@ -35,7 +36,8 @@ sucrés et préparés au yogourt nature.
    de pépites de chocolat.
 3. Dans un autre bol, écraser à la fourchette les 330 g de bananes mûres
    jusqu'à obtenir une purée lisse. Ajouter les 2 œufs, les 120 g de
-   yogourt et les 70 g d'huile, puis fouetter jusqu'à obtenir un mélange
+   yogourt nature 2 % (ou les 90 g de yogourt grec 2 % et les 30 g
+   d'eau) et les 70 g d'huile, puis fouetter jusqu'à obtenir un mélange
    homogène.
 4. Verser les ingrédients liquides sur les ingrédients secs et mélanger
    délicatement à la spatule juste assez pour qu'il n'y ait plus de traces
@@ -47,3 +49,12 @@ sucrés et préparés au yogourt nature.
    en ressorte propre ou avec quelques miettes humides.
 7. Laisser tiédir 5 minutes dans le moule avant de transférer sur une
    grille.
+
+## Alternative au yogourt grec 2 %
+
+Pour remplacer les 120 g de yogourt nature 2 %, utiliser **90 g de
+yogourt grec nature 2 %** et **30 g d'eau**. Comme le yogourt grec est
+égoutté et plus riche en protéines, l'ajout des 30 g d'eau rétablit
+l'hydratation de la pâte et conserve le même poids total (environ 90 g
+par muffin) ainsi que la même texture moelleuse, sans modifier le temps
+de cuisson.
