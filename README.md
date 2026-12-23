@@ -17,4 +17,5 @@ adaptées pour être un peu moins sucrées que la moyenne.
 - [Pains fourrés](pains-fourres.md)
 - [Ragoût de boulettes du Saguenay](ragout-de-boulettes-du-saguenay.md)
 - [Salade de chou](salade-de-chou.md)
+- [Tortillas de maïs](tortillas-de-mais.md)
 - [Tourtière du Saguenay](tourtiere-du-saguenay.md)
