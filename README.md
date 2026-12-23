@@ -15,6 +15,7 @@ adaptées pour être un peu moins sucrées que la moyenne.
 - [Pain en cocotte](pain-en-cocotte.md)
 - [Pain tranché](pain-tranche.md)
 - [Pains fourrés](pains-fourres.md)
+- [Pouding chômeur](pouding-chomeur.md)
 - [Ragoût de boulettes du Saguenay](ragout-de-boulettes-du-saguenay.md)
 - [Salade de chou](salade-de-chou.md)
 - [Tortillas de maïs](tortillas-de-mais.md)
