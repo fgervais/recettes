@@ -66,7 +66,7 @@ gramme près pour un résultat répétable dans **le plat blanc**
 5. Rouler la pâte fermement en un cylindre à partir du côté long (45 cm) et
    pincer le joint pour le sceller.
 6. Couper le cylindre en 12 tranches égales d'environ 3,7 cm à l'aide d'un
-   couteau bien affûté ou de fil dentaire non ciré.
+   coupe-pâte.
 7. Disposer les 12 brioches dans le plat blanc en grille de 3 × 4.
 
 ### 4. Deuxième levée et cuisson
