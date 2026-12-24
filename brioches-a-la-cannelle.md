@@ -7,7 +7,7 @@ gramme près pour un résultat répétable dans **le plat blanc**
 - **Rendement** : 12 grosses brioches
 - **Préparation** : 30 minutes
 - **Levée** : 1 h 45
-- **Cuisson** : 28 minutes à 175 °C (350 °F)
+- **Cuisson** : 45 minutes à 180 °C (350 °F) en mode convection
 - **Équipement** : le plat blanc (plat en verre blanc de
   22 cm × 33 cm × 5,5 cm), beurré
 
@@ -73,11 +73,12 @@ gramme près pour un résultat répétable dans **le plat blanc**
 
 1. Couvrir le plat et laisser lever pendant 45 minutes, jusqu'à ce que les
    brioches soient bien gonflées et se touchent.
-2. Préchauffer le four à **175 °C (350 °F)** avec la grille au centre.
-3. Cuire pendant **28 minutes** (vérifier dès 25 minutes), jusqu'à ce que le
-   dessus soit doré et que le cœur atteigne **88 °C** au thermomètre.
-   *Astuce* : si le dessus dore trop vite vers la fin, couvrir lâchement
-   d'un papier d'aluminium pour les 5 dernières minutes.
+2. Préchauffer le four à **180 °C (350 °F) en mode convection** avec la
+   grille au centre.
+3. Cuire pendant **45 minutes**, jusqu'à ce que le dessus soit doré et que
+   le cœur de la brioche du centre atteigne **88 °C** au thermomètre.
+   *Astuce* : si le dessus dore trop vite, couvrir lâchement d'un papier
+   d'aluminium pour la fin de la cuisson.
 4. Laisser tiédir dans le plat 15 minutes avant de servir (le verre
    conserve bien la chaleur).
 
