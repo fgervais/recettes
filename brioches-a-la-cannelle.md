@@ -24,9 +24,9 @@ gramme près pour un résultat répétable dans **le plat blanc**
 
 ### Garniture à la cannelle
 
-- 115 g de beurre non salé, ramolli à température ambiante
-- 100 g de cassonade
-- 3 g (1 c. à thé) de cannelle moulue
+- 35 g de beurre non salé, fondu et tiédi
+- 80 g de cassonade
+- 2 g (¾ c. à thé) de cannelle moulue
 
 ### Glaçage léger *(optionnel)*
 
@@ -59,10 +59,10 @@ gramme près pour un résultat répétable dans **le plat blanc**
 1. Beurrer généreusement **le plat blanc**.
 2. Dégazer la pâte et l'abaisser au rouleau sur un plan de travail propre
    en un rectangle de 35 cm × 45 cm (environ 6 mm d'épaisseur).
-3. Étendre uniformément les 115 g de beurre ramolli sur toute la surface
-   de la pâte.
-4. Mélanger les 100 g de cassonade et les 3 g de cannelle dans un petit bol,
-   puis saupoudrer uniformément sur le beurre.
+3. Étendre uniformément les 35 g de beurre fondu tiédi sur toute la
+   surface de la pâte à l'aide d'une spatule.
+4. Mélanger les 80 g de cassonade et les 2 g de cannelle dans un petit
+   bol, puis saupoudrer uniformément sur le beurre.
 5. Rouler la pâte fermement en un cylindre à partir du côté long (45 cm) et
    pincer le joint pour le sceller.
 6. Couper le cylindre en 12 tranches égales d'environ 3,7 cm à l'aide d'un
