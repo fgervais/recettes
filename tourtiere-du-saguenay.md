@@ -25,7 +25,7 @@ blanc** (`22 cm × 33 cm × 5,5 cm`).
 
 - 600 g de pommes de terre pelées, en cubes de 1 cm
 - 13 g (2 ¼ c. à thé) de sel fin
-- 650 g (650 ml) d'eau froide
+- 550 g (550 ml) d'eau froide
 - 450 g de pâte feuilletée au beurre du commerce, décongelée au
   réfrigérateur
 
@@ -49,7 +49,7 @@ blanc** (`22 cm × 33 cm × 5,5 cm`).
    mélanger pour répartir uniformément.
 4. Transférer le tout dans **le plat blanc** et égaliser la surface en
    tassant légèrement.
-5. Verser les 650 g (650 ml) d'eau froide sur la garniture (l'eau doit
+5. Verser les 550 g (550 ml) d'eau froide sur la garniture (l'eau doit
    monter juste sous le niveau supérieur des cubes, sans dépasser).
 6. Abaisser ou disposer les 450 g de pâte feuilletée en un rectangle de
    22 cm × 33 cm et déposer directement sur la garniture pour couvrir le
